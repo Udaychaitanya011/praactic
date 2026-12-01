@@ -79,7 +79,7 @@ public class code {
                     return;
 
                 default:
-                    System.out.println("Invalid choice!");
+                    System.out.println("i");
             }
         }
     }
